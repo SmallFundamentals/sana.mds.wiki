@@ -9,3 +9,13 @@
     - Writes chunked binary data to the BinaryResource object associated with an encounter (saved procedure). It overwrites zero-filled section at the given index with given binary data.
     - arguments: sp_guid, element_id, element_type, binary_guid, file_size, index, byte_data
     - return: a tuple of result (bool) and message (string)
+
+**src/mds/api/v1/json.py**: This file contains the endpoints that Java client accesses. The endpoints use APIs in `api.py`.
+
+- `checksums_get`
+    - arguments: request object, which should contain ChecksumRequestForm
+    - return: a tuple of two checksums (list) in JSON
+
+- `rolling_binarychunk_submit`
+    - arguments: request object, which should contain RollingBinaryPacketForm
+    - return: success or fail message
