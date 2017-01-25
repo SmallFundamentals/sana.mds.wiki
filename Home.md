@@ -19,3 +19,8 @@ python manage.py collectstatic
 ```
 - Run `service apache2 reload`
 - Check apache logs in `/var/log/apache2/error.log` to make sure apache is reloaded
+
+### Running Tests in Blake's Digital Ocean
+
+- Make sure you reloaded `mds` so that the symlink in `/opt/sana/` is fresh
+- Run `python /opt/sana/sana.mds/manage.py test mds.tests`
