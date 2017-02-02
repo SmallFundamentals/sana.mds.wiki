@@ -5,7 +5,7 @@ Welcome to the sana.mds wiki!
 ### Reloading MDS in Blake's Digital Ocean
 
 - Make sure you're `root`
-- Run `ln -sfn /root/git/sana.mds/src/mds/ /opt/sana/sana.mds/mds` (assuming you only changed stuff in `mds` folder)
+- Run `ln -sfn /home/sana/git/sana.mds/src/mds/ /opt/sana/sana.mds/mds` (assuming you only changed stuff in `mds` folder)
 - Create setting files
 ```
 cp /opt/sana/sana.mds/mds/settings.py.tmpl /opt/sana/sana.mds/mds/settings.py
