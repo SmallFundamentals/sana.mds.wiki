@@ -14,9 +14,11 @@
 **src/mds/api/v1/json.py**: This file contains the endpoints that Java client accesses. The endpoints use APIs in `api.py`.
 
 - `checksums_get`
+    - url: json/checksums/get/
     - arguments: request object, which should contain ChecksumRequestForm
     - return: a tuple of two checksums (list) in JSON
 
 - `rolling_binarychunk_submit`
+    - url: json/rolling_binarychunk/submit/
     - arguments: request object, which should contain RollingBinaryPacketForm
     - return: success or fail message
